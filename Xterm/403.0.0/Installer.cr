@@ -32,16 +32,16 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install-ti",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install-ti",
                     path:       buildDirectoryPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications")
 
         copyFile(   "#{buildDirectoryPath}*.desktop",
-                    "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications/")
+                    "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/")
     end
 
 end
