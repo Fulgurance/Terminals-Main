@@ -12,32 +12,23 @@ WEBSITE
     https://invisible-island.net/xterm/
 DEPENDENCIES
         @XorgBase-Main:Xorg-Applications>=0.0.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Emacs
     description: Enable emacs support
     dependencies:
         @TextEditors-Main:Emacs>=29.1.0
-    kernelDependencies:
 
     name: Pcre
     description: Enable pcre support
     dependencies:
         @BaseLibraries-Main:Pcre>=8.45.0
-    kernelDependencies:
 
     name: Pcre2
     description: Enable pcre2 support
     dependencies:
         @BaseLibraries-Main:Pcre2>=10.42.0
-    kernelDependencies:
 
     name: Valgrind
     description: Enable valgrind support
     dependencies:
         @Utilities-Main:Valgrind>=3.21.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
