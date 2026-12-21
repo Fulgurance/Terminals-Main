@@ -1,5 +1,3 @@
-PORT
-    Terminals-Main
 NAME
     Xterm
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Terminal emulator for the X Window System
+    Runs command-line applications in a terminal window on the X Window System.
 WEBSITE
     https://invisible-island.net/xterm/
 DEPENDENCIES
