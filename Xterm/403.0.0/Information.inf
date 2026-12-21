@@ -9,7 +9,10 @@ DESCRIPTION
 WEBSITE
     https://invisible-island.net/xterm/
 DEPENDENCIES
-    @XorgBase-Main:Xorg-Applications>=0.0.0
+    @XorgBase-Main:LibXaw>=1.0.15
+    @XorgBase-Main:LibXt>=1.3.0
+    @XorgBase-Main:LibXmu>=1.1.4
+    @XorgBase-Main:LibX11>=1.8.6
 OPTIONS
     name: Emacs
     description: Enable emacs support
