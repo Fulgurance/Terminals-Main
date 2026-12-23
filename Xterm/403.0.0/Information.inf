@@ -33,3 +33,13 @@ OPTIONS
     description: Enable valgrind support
     dependencies:
         @Utilities-Main:Valgrind>=3.21.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static --with-app-defaults=/etc/X11/app-defaults
+    phases: Configure

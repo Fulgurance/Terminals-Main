@@ -14,13 +14,14 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:      "--prefix=/usr          \
-                                        --sysconfdir=/etc       \
-                                        --localstatedir=/var    \
-                                        --disable-static        \
-                                        --with-app-defaults=/etc/X11/app-defaults",
-                        path:           buildPath,
-                        environment:    {"TERMINFO" => "/usr/share/terminfo"})
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr          \
+                                 --sysconfdir=/etc       \
+                                 --localstatedir=/var    \
+                                 --disable-static        \
+                                 --with-app-defaults=/etc/X11/app-defaults",
+                     path: buildPath,
+                     environment: {"TERMINFO" => "/usr/share/terminfo"})
     end
     
     def build
