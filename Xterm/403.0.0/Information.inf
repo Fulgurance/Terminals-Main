@@ -22,12 +22,12 @@ OPTIONS
     name: Pcre
     description: Enable pcre support
     dependencies:
-        @BaseLibraries-Main:Pcre>=8.45.0
+        @BaseLibraries-Main:Pcre>=8.45
 
     name: Pcre2
     description: Enable pcre2 support
     dependencies:
-        @BaseLibraries-Main:Pcre2>=10.42.0
+        @BaseLibraries-Main:Pcre2>=10.42
 
     name: Valgrind
     description: Enable valgrind support
