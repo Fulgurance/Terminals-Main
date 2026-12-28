@@ -13,25 +13,43 @@ DEPENDENCIES
     @XorgBase-Main:LibXt>=1.3.0
     @XorgBase-Main:LibXmu>=1.1.4
     @XorgBase-Main:LibX11>=1.8.6
+BUILDDEPENDENCIES
+    @XorgBase-Main:LibXaw>=1.0.15
+    @XorgBase-Main:LibXt>=1.3.0
+    @XorgBase-Main:LibXmu>=1.1.4
+    @XorgBase-Main:LibX11>=1.8.6
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Emacs
     description: Enable emacs support
     dependencies:
+        @TextEditors-Main:Emacs>=29.1.0
+    buildDependencies:
         @TextEditors-Main:Emacs>=29.1.0
 
     name: Pcre
     description: Enable pcre support
     dependencies:
         @BaseLibraries-Main:Pcre>=8.45
+    buildDependencies:
+        @BaseLibraries-Main:Pcre>=8.45
 
     name: Pcre2
     description: Enable pcre2 support
     dependencies:
         @BaseLibraries-Main:Pcre2>=10.42
+    buildDependencies:
+        @BaseLibraries-Main:Pcre2>=10.42
 
     name: Valgrind
     description: Enable valgrind support
     dependencies:
+        @Utilities-Main:Valgrind>=3.21.0
+    buildDependencies:
         @Utilities-Main:Valgrind>=3.21.0
 ALLOWEDLOCALTOOLS
     name: Configure
