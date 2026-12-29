@@ -3,11 +3,11 @@ class Target < ISM::Software
     def prepare
         super
 
-        replaceFileText(path:       "#{buildPath}/termcap",
+        replaceFileText(path:       "#{sourcePath}/termcap",
                         text:       ":tc=xterm-new:",
                         newText:    ":tc=xterm-new:kb=^?:")
 
-        appendToFile( path:   "#{buildPath}/terminfo",
+        appendToFile( path:   "#{sourcePath}/terminfo",
                         data:   "\tkbs=\\177,")
     end
 
@@ -20,28 +20,28 @@ class Target < ISM::Software
                                  --localstatedir=/var    \
                                  --disable-static        \
                                  --with-app-defaults=/etc/X11/app-defaults",
-                     path: buildPath,
+                     path: inSourceBuildPath,
                      environment: {"TERMINFO" => "/usr/share/terminfo"})
     end
     
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
     
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install-ti",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
 
         createDirectory(path: "#{stagedPath}usr/share/applications")
 
-        copyFile(   path: "#{buildPath}*.desktop",
+        copyFile(   path: "#{inSourceBuildPath}*.desktop",
                     targetPath: "#{stagedPath}usr/share/applications/")
     end
 
