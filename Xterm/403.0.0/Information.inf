@@ -61,3 +61,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-static --with-app-defaults=/etc/X11/app-defaults
     phases: Configure
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild
